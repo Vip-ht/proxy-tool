@@ -1,0 +1,34 @@
+# Prompt & local notes
+prompt_proxy_box_for_magisk.md
+prompt_*.md
+
+# Local runtime state, proxy lists & logs (prevents leaking credentials)
+data/
+proxies*.txt
+proxies*.csv
+*.log
+
+# Downloaded Magisk modules & cached kernel binaries (large files)
+downloads/
+*.zip
+*.tar.xz
+*.gz
+
+# Python caches, builds & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# IDE & OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
