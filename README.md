@@ -4,6 +4,12 @@
 
 ---
 
+## Giao diện ứng dụng
+
+![Giao diện ADB Proxy Manager](assets/screenshot.png)
+
+---
+
 ## Tính năng chính
 
 - **Quản lý thiết bị ADB đa luồng:**
@@ -99,6 +105,8 @@ proxy-tool/
 ├── requirements.txt     # Thư viện phụ thuộc (PyYAML, requests)
 ├── tests/
 │   └── test_core.py     # Unit tests cho parser, generator, state store và ADB helpers
+├── assets/
+│   └── screenshot.png   # Ảnh chụp giao diện ứng dụng
 ├── .gitignore
 └── README.md
 ```
